@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+!time_to_reach_the_sun_center/data/
+!mystery_of_two_sides_of_the_moon/data/
+.DS_Store
+sources/
+

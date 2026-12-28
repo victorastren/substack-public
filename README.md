@@ -1,0 +1,35 @@
+# Article Code Collections (Substack)
+
+Welcome! This repository hosts standalone Python implementations, datasets, precomputed numerical outputs, unit tests, and visualization scripts supporting articles published on Substack.
+
+## 📁 Repository Projects
+
+Each folder inside this repository corresponds to an individual article:
+
+### [How Long to Fall to the Sun's Center?](time_to_reach_the_sun_center/)
+Analytical gravitational free-fall models, BS2005-OP standard solar model numerical integration, energy-conservation verification, and scientific visualization suite:
+- Dimensional analysis & nominal IAU 2015 solar scales ($\tau_\odot \simeq 26.55\;\mathrm{min}$, $g_\odot \simeq 274.2\;\mathrm{m\,s^{-2}}$, $v_\odot \simeq 437\;\mathrm{km\,s^{-1}}$)
+- Closed-form & parametric trajectories across constant gravity ($37.54\;\mathrm{min}$), point mass ($29.49\;\mathrm{min}$), and homogeneous sphere ($41.70\;\mathrm{min}$)
+- 1,268-zone BS2005-OP solar interior mass & density profiles ($89\%$ of $M_\odot$ within $0.5\,R_\odot$; central density $\approx 153\;\mathrm{g\,cm^{-3}}$)
+- High-order Runge–Kutta (`DOP853`) radial integration ($t_{\mathrm{solar}} \simeq 30.65\;\mathrm{min}$, $v_{\mathrm{center}} \simeq 1,239\;\mathrm{km\,s^{-1}}$, peak gravity $8.6\,g_\odot$ at $0.166\,R_\odot$)
+- Independent regularized mechanical-energy quadrature cross-check ($\Delta u_0 / u_0 \simeq 6.70 \times 10^{-11}$) & five-scheme interpolation sensitivity analysis (spread $< 0.004\;\mathrm{s}$)
+- Substack-themed Table 1 summary graphic (`code/generate_table_1.py`)
+
+For setup, execution, and unit tests, please refer to the project [README](time_to_reach_the_sun_center/README.md).
+
+### [Why Are the Two Sides of the Moon So Different?](mystery_of_two_sides_of_the_moon/)
+Planetary remote-sensing synthesis, spherical-harmonic GRAIL crustal modeling, lunar magma ocean and volcanism physics, and Blue Ghost / Apollo heat-budget analysis:
+- Global near-side vs. far-side orthographic maps from LROC WAC imagery ($\sim 20\times$ larger near-side mare basalt coverage) and LOLA laser altimetry ($1,737.4\;\mathrm{km}$ reference sphere, South Pole-Aitken basin)
+- $4\pi$ geodesy-normalized spherical-harmonic synthesis ($\ell_{\max} = 600$, $0.25^\circ$ grid) of the GRAIL crustal thickness model ($40.0\;\mathrm{km}$ global mean; $\sim 30\;\mathrm{km}$ in Oceanus Procellarum vs. $\sim 70\;\mathrm{km}$ in far-side highlands) and Lunar Prospector $0.5^\circ$ thorium abundance ($5\text{–}12\;\mathrm{ppm}$ around Mare Imbrium vs. $< 2\;\mathrm{ppm}$ in highlands)
+- Lunar magma ocean fractional crystallization ($\sim 4.5\text{–}4.43\;\mathrm{Ga}$), anorthositic plagioclase flotation, subcrustal KREEP residual enrichment, and incompatible-element concentration $C_{\mathrm{liquid}} / C_0 = 1 / (1 - f)$
+- Asymmetric volcanism mechanisms: hydrostatic magma negative-buoyancy pressure deficit $\Delta P_b = (\rho_{\mathrm{magma}} - \rho_{\mathrm{crust}}) g h$ ($9.72\;\mathrm{MPa}$ at $30\;\mathrm{km}$ vs. $22.68\;\mathrm{MPa}$ at $70\;\mathrm{km}$), radiogenic heating & KREEP solidus depression ($T > T_{\mathrm{solidus}}$), and South Pole-Aitken impact-induced mantle redistribution
+- Subsurface Fourier thermal conduction ($q = k\,dT/dz$), complete 9-depth Mare Crisium **LISTER** regolith thermal profiles from Blue Ghost ($14 \pm 2\;\mathrm{mW\,m^{-2}}$) alongside Apollo 15 ($21 \pm 3\;\mathrm{mW\,m^{-2}}$) & Apollo 17 ($16 \pm 2\;\mathrm{mW\,m^{-2}}$), and crustal-mantle heat-budget decomposition ($q = q_m + \int_0^h A(z)\,dz$) quantifying hidden subcrustal radioactive enrichment
+
+For setup, execution, and unit tests, please refer to the project [README](mystery_of_two_sides_of_the_moon/README.md).
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
