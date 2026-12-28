@@ -27,6 +27,15 @@ Planetary remote-sensing synthesis, spherical-harmonic GRAIL crustal modeling, l
 
 For setup, execution, and unit tests, please refer to the project [README](mystery_of_two_sides_of_the_moon/README.md).
 
+### [The 1922 Solar Eclipse: A More Precise Test of General Relativity](1922_solar_eclipse_expedition/)
+Gravitational starlight-deflection calculations, astrometric experimental schematics, historical measurement comparisons, and scientific visualization suite for the 1922 Lick Observatory expedition to Wallal, Western Australia:
+- Light-deflection geometry ($\delta\theta = 4GM_\odot / (c^2 R_\odot) \approx 1.75''$) and theoretical comparison between Einstein's 1911 / Newtonian treatment ($0.83''$ with 1911 parameters; $\approx 0.87''$ modern) and general relativity (1915)
+- Wallal astrometric experimental design pairing May 1922 Tahiti reference plates, totality exposures, and an auxiliary check field $>90^\circ$ from the Sun
+- Technical reconstruction of the twin 15-foot Einstein cameras and differential intermediate-plate reduction schematic ($2^\circ$ outer reference boundary)
+- Empirical result comparison: Campbell & Trumpler (1923) 15-foot result ($1.72'' \pm 0.11''$) and Trumpler (1928) combined result ($1.75'' \pm 0.09''$) alongside 1919 Príncipe and Sobral measurements
+
+For setup, execution, and unit tests, please refer to the project [README](1922_solar_eclipse_expedition/README.md).
+
 ---
 
 ## 📄 License
