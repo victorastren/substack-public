@@ -46,6 +46,15 @@ Relativistic black-hole geometry, geodesic integration, quasinormal ringdown, ro
 
 For setup, execution, and unit tests, please refer to the project [README](the_golden_age_of_black_hole_physics/README.md).
 
+### [Fisher Information and Parameter Uncertainty in Nonlinear Models](fisher_information_parameter_uncertainty/)
+Nonlinear logistic growth modeling, Jacobian sensitivity diagnostics, Fisher information eigenanalysis, confidence ellipses, and out-of-sample forecast validation using quarterly paid-subscriber counts:
+- Quarterly paid-subscriber time series (Q1 2020–Q3 2026) and logistic growth model fitting ($N(t; K, r, t_0)$) via nonlinear least squares
+- Parameter degeneracy and near-linear dependence in the $8 \times 3$ scaled Jacobian matrix across fixed saturation levels ($K = 4, 10, 50\;\mathrm{million}$)
+- Fisher information matrix ($\mathbf{F} = \mathbf{J}^\top \mathbf{J} / \sigma^2$), eigenvalue spectra, spectral condition numbers, and 68% / 95% confidence ellipses
+- Multi-window identifiability evolution (2020–2025), delta-method forecast uncertainty bands through 2030, and out-of-sample evaluation against Q1–Q3 2026 actuals
+
+For setup, execution, and unit tests, please refer to the project [README](fisher_information_parameter_uncertainty/README.md).
+
 ---
 
 ## 📄 License
