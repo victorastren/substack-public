@@ -36,6 +36,16 @@ Gravitational starlight-deflection calculations, astrometric experimental schema
 
 For setup, execution, and unit tests, please refer to the project [README](1922_solar_eclipse_expedition/README.md).
 
+### [The Golden Age of Black Hole Physics (1963–1974)](the_golden_age_of_black_hole_physics/)
+Relativistic black-hole geometry, geodesic integration, quasinormal ringdown, rotational energy extraction, and thermodynamic visualizations supporting the technical article on the golden age of black-hole physics:
+- Oppenheimer–Snyder (1939) collapse ($R_0 = 3r_s$, proper time vs. Schwarzschild coordinate time) and Lense–Thirring frame dragging ($\Omega_{\mathrm{LT}} \propto r^{-3}$)
+- Petrov Type I vs. Type D algebraic specialness, Goldberg–Sachs shear-free twisting null congruences, Boyer–Lindquist coordinate deformation, and Kerr spacetime anatomy ($r_+$, $r_-$, $r_e(\theta)$, ring singularity)
+- 3D bound timelike geodesics via `KerrGeoPy` (planar Schwarzschild rosette vs. prograde Kerr nodal precession at $a/m = 0.8$) and $(\ell=2, m=2, n=0)$ Kerr quasinormal ringdown
+- Penrose process 4-momentum splitting inside the ergosphere ($E_0 = E_1 + E_2$, $E_1 < 0$, $E_2 > E_0$) and Christodoulou irreducible mass
+- Hawking's classical area theorem ($dA/dt \ge 0$, $A_f \ge A_1 + A_2$), Bekenstein's generalized second law animation, and Hawking thermal emission modulated by greybody factors
+
+For setup, execution, and unit tests, please refer to the project [README](the_golden_age_of_black_hole_physics/README.md).
+
 ---
 
 ## 📄 License
