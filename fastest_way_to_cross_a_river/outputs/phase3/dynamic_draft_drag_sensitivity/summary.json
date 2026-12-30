@@ -1,0 +1,48 @@
+{
+  "stage0_recomputed_cases": 12,
+  "stage0_loaded_cache_cases": 56,
+  "stage0_recomputed_max_abs_diff_s": 5.684341886080801e-13,
+  "stage1_total_rows": 280,
+  "stage1_validated_rows": 207,
+  "stage1_unvalidated_finite_rows": 27,
+  "stage1_status_counts": {
+    "valid": 207,
+    "infeasible_current_exceeds_speed": 38,
+    "check_required": 27,
+    "numerical_failure": 8
+  },
+  "heatmap_total_rows": 144,
+  "heatmap_validated_rows": 71,
+  "heatmap_unvalidated_finite_rows": 5,
+  "e1_8m_refined_best_mass_n180_kg": 700.0,
+  "e1_8m_refined_best_time_n180_s": 237.16878448680404,
+  "e1_8m_refined_best_mass_n280_kg": 725.0,
+  "e1_8m_refined_best_time_n280_s": 237.20970905122851,
+  "e1_8m_refined_gain_n280_pct": 8.97692941112852,
+  "validation_passed": 10,
+  "validation_total": 10,
+  "mesh_convergence_median_abs_diff_s": 0.0382084412769501,
+  "mesh_convergence_max_abs_diff_s": 0.7715311389108024,
+  "empirical_right_edge_slope": 3.4819235776207296,
+  "empirical_left_edge_slope": 4.261165651950002,
+  "synthetic_H_discharge_matched_m": 4.119056834453453,
+  "stage3_status_counts": {
+    "valid": 223,
+    "infeasible_current_exceeds_speed": 177,
+    "check_required": 84,
+    "numerical_failure": 14,
+    "infeasible_freeboard": 2,
+    "ode_valid_unflagged_opt": 1
+  },
+  "empirical_ukc_validation_sources": {
+    "independent_ode_extrema": 80
+  },
+  "e1_8m_optimum_description": "flat minimum around 700-750 kg (sampled N=280 minimum 725 kg, 237.210 s, +8.98%; 650-750 kg all within 0.06 s)",
+  "mesh_convergence_max_pct_diff": 0.3072565598208645,
+  "stale_phys_keys_repaired_stage1": 51,
+  "stale_phys_keys_repaired_stage3": 36,
+  "phys_key_mismatches_remaining": 0,
+  "empirical_rows_revalidated_against_refined_cache": 17,
+  "bathymetry_max_ukc_violation_m_validated": 0.0227931896439189,
+  "ode_endpoint_error_max_m_validated": 0.1069786583629941
+}

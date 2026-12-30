@@ -1,0 +1,35 @@
+{
+  "experiment": "Influence of boat mass, draft, and hydrodynamic drag on optimal river-crossing trajectories",
+  "river_section": "PY13",
+  "stage": "S2Bis",
+  "reconstruction": "E3_smooth_hermite (PCHIP)",
+  "scripts": [
+    "src/river_crossing/hull.py",
+    "src/river_crossing/bathymetry.py",
+    "src/river_crossing/solvers/dynamic_draft_drag.py",
+    "experiments/phase3_dynamic_draft_drag_sensitivity.py",
+    "experiments/phase3_draft_drag_revalidation.py",
+    "experiments/phase3_draft_drag_freeze.py",
+    "generate_figure_draft_drag_sensitivity.py",
+    "generate_figure_p4_predicted_travel_times.py"
+  ],
+  "tests": [
+    "tests/test_hull.py",
+    "tests/test_bathymetry.py",
+    "tests/test_dynamic_draft_drag.py"
+  ],
+  "bundled_copies": [
+    "generate_figure_draft_drag_sensitivity.py",
+    "generate_figure_p4_predicted_travel_times.py",
+    "phase3_draft_drag_freeze.py",
+    "phase3_draft_drag_revalidation.py",
+    "phase3_dynamic_draft_drag_sensitivity.py"
+  ],
+  "figures": [
+    "fig01_physical_dependence.png",
+    "fig02_optimal_crossing_times_g1.png",
+    "fig02b_optimal_crossing_times_g2.png",
+    "fig03_optimal_trajectories.png",
+    "fig04_sensitivity_analysis.png"
+  ]
+}

@@ -45,6 +45,18 @@ The project develops a hierarchy of navigation models of increasing physical and
 
 *(Note: `generate_figure6_adcp_measurements.py` and `generate_figure7_velocity_profiles.py` retain their original internal development filenames while generating Figures P1 and P2, respectively.)*
 
+### Supplementary Phase 3 Figures & Tables
+
+| Asset | File | Script |
+|---|---|---|
+| Bank-clearance routes | [rhone_pyrimont_bank_clearance_routes.png](images/rhone_pyrimont_bank_clearance_routes.png) | `generate_figure_bank_clearance_routes.py` |
+| Bank-clearance dynamics | [rhone_pyrimont_bank_clearance_dynamics.png](images/rhone_pyrimont_bank_clearance_dynamics.png) | `generate_figure_bank_clearance_dynamics.py` |
+| Bank-clearance dynamics table | [rhone_pyrimont_bank_clearance_dynamics_table.png](images/rhone_pyrimont_bank_clearance_dynamics_table.png) | `generate_figure_bank_clearance_dynamics.py` |
+| Upstream compensation table | [rhone_pyrimont_upstream_compensation_table.png](images/rhone_pyrimont_upstream_compensation_table.png) | `generate_table_upstream_compensation.py` |
+| Mass sensitivity (times, relative, trajectories) | [times](images/rhone_pyrimont_mass_sensitivity_times.png), [relative](images/rhone_pyrimont_mass_sensitivity_relative.png), [trajectories](images/rhone_pyrimont_mass_sensitivity_trajectories.png) | `generate_figure_mass_sensitivity.py` |
+| Mass-minima refinement | [rhone_pyrimont_mass_minima_refinement.png](images/rhone_pyrimont_mass_minima_refinement.png) | `generate_figure_mass_minima_refinement.py` |
+| Draft–drag sensitivity | *(outputs in `outputs/phase3/dynamic_draft_drag_sensitivity/figures/`)* | `generate_figure_draft_drag_sensitivity.py` |
+
 ---
 
 ## 📁 Directory Structure
@@ -65,13 +77,13 @@ fastest_way_to_cross_a_river/
 │   ├── validation/                           # Analytical & numerical cross-validation utilities
 │   └── phase3/                               # Critical thresholds, HJB, uncertainty & Phase 2B data repository
 ├── experiments/                              # Phase 1–3 experiment runners (incl. phase3e_e1_extension.py)
-├── outputs/                                  # Curated precomputed inputs (~23 MB; 28 files)
+├── outputs/                                  # Precomputed Phase 1–3 inputs & experiment outputs (excl. solver caches)
 │   ├── results/                              # Phase 1 sweeps, parabolic benchmarks & critical thresholds
 │   ├── phase2/                               # Inventory, QC, mean profiles, vertical fields (.nc), fits & geometry
-│   └── phase3/                               # Asymmetric thresholds, vortex sweep, empirical regimes & E1 dynamics
-├── images/                                   # 18 scientific figure PNGs
+│   └── phase3/                               # Analytical, vortical, empirical, accessibility & dynamic sensitivity outputs
+├── images/                                   # 18 article figures, 8 supplementary Phase 3 figures & CSV summary
 ├── tests/                                    # Unit tests (core solvers, ADCP, Phase 3 & figure integrity)
-└── generate_*.py                             # 14 standalone scientific figure-generation scripts
+└── generate_*.py                             # 20 standalone figure-generation scripts (14 article + 6 supplementary)
 ```
 
 ---
@@ -154,3 +166,4 @@ Two raw ADCP archive-reader tests (`test_adcp_coordinates.py` and `test_adcp_rea
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](../LICENSE) file for details.
+

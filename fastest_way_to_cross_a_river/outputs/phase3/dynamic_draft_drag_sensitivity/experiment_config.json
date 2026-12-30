@@ -1,0 +1,57 @@
+{
+  "section_id": "PY13",
+  "stage_id": "S2Bis",
+  "reconstruction_id": "E3_smooth_hermite",
+  "river_width_m": 72.37264250230656,
+  "published_discharge_m3_s": 432.8,
+  "reported_adcp_discharge_m3_s": 415.6907910494488,
+  "nominal_hull": {
+    "length_m": 3.0,
+    "beam_m": 1.0,
+    "waterplane_area_m2": 3.0,
+    "hull_depth_m": 0.55,
+    "empty_mass_kg": 100.0,
+    "min_freeboard_m": 0.15,
+    "max_admissible_mass_kg": 1200.0,
+    "water_density_kg_m3": 1000.0,
+    "ref_drag_coeff_kg_m": 10.0,
+    "propulsion_force_n": 22.5,
+    "drag_alpha": 0.25
+  },
+  "nominal_synthetic_bathymetry": {
+    "bank_slope": 0.05,
+    "shelf_width_m": 8.0,
+    "transition_width_m": 4.0,
+    "main_depth_m": 4.0,
+    "main_depth_discharge_matched_upper_vel_m": 4.119056834453453
+  },
+  "empirical_bathymetry_summary": {
+    "name": "empirical_PY13_S2Bis",
+    "measured_y_min_m": 0.4957030308377161,
+    "measured_y_max_m": 71.87693947146884,
+    "depth_at_measured_y_min_m": 1.7260000705718994,
+    "depth_at_measured_y_max_m": 2.1122727285731924,
+    "right_edge_slope": 3.4819235776207296,
+    "left_edge_slope": 4.261165651950002
+  },
+  "g2_offset_m": 10.0,
+  "stage1_masses_kg": [
+    100.0,
+    110.0,
+    140.0,
+    200.0,
+    300.0,
+    400.0,
+    600.0,
+    800.0,
+    1000.0,
+    1200.0
+  ],
+  "prescribed_clearances_m": [
+    0.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "original_8m_gain_pct": 8.95827792081143
+}

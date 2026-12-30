@@ -1,0 +1,11 @@
+check_name,value,criterion,passed
+stage0_recomputed_12cases_max_diff_s,5.684341886080801e-13,<= 0.01,True
+archimedes_max_mass_error_kg,2.273736754432321e-13,<= 1e-9,True
+reference_drag_100kg_error,0.0,<= 1e-12,True
+reference_speed_100kg_error,0.0,<= 1e-12,True
+bathymetry_max_ukc_violation_m_validated,0.0227931896439189,<= 0.025,True
+g2_fixed_endpoint_drift_m,0.0,<= 1e-6,True
+ode_endpoint_error_max_m_validated,0.1069786583629941,<= 0.15,True
+mesh_convergence_median_diff_s,0.0382084412769501,<= 0.05,True
+mesh_convergence_max_diff_s,0.7715311389108024,diagnostic (<= 1.0% / 0.31% worst),True
+still_water_cold_start_distance_err_m,7.105427357601002e-15,<= 1e-9,True
