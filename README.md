@@ -64,6 +64,15 @@ Analytical, variational, optimal-control, and Newtonian point-mass boat-dynamics
 
 For setup, execution, and unit tests, please refer to the project [README](fastest_way_to_cross_a_river/README.md).
 
+### [From Newton to Hamilton: The Road to Modern Dynamics](the_road_to_modern_dynamics/)
+Analytical mechanics visualizations, portrait composites, historical timeline, and numerical verification suite tracing the evolution from Newtonian forces to Lagrangian and Hamiltonian dynamics:
+- Pendulum transition from constrained Cartesian coordinates $(x, y)$ with unknown tension to a single generalized coordinate $\theta$, and generalized-coordinate taxonomy across simple pendulum, double pendulum, and bead on a curved track
+- Lagrangian vs. Hamiltonian comparison contrasting $n$ second-order Euler–Lagrange equations on $TQ$ with $2n$ first-order canonical equations on phase space $T^*Q$ via the Legendre transformation
+- Nonlinear pendulum phase portrait illustrating libration orbits, continuous rotation, stable center, unstable saddles, and the homoclinic separatrix ($E = 2mgl$)
+- Archival portrait composites (Euler, d’Alembert, Lagrange; Hamilton, Jacobi) and milestone timeline from Newton (1687) to Poincaré (1890)
+
+For setup, execution, and unit tests, please refer to the project [README](the_road_to_modern_dynamics/README.md).
+
 ---
 
 ## 📄 License
