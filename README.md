@@ -55,6 +55,15 @@ Nonlinear logistic growth modeling, Jacobian sensitivity diagnostics, Fisher inf
 
 For setup, execution, and unit tests, please refer to the project [README](fisher_information_parameter_uncertainty/README.md).
 
+### [What Is the Fastest Way to Cross a River?](fastest_way_to_cross_a_river/)
+Analytical, variational, optimal-control, and Newtonian point-mass boat-dynamics models evaluated against October 2010 ADCP measurements on the Rhône at Pyrimont:
+- Still-water and uniform-current baselines, constant-heading optimality via Jensen's inequality, and analytical Beta-family shear profiles across dimensionless current strengths $\beta = U/V$
+- Calculus-of-variations heading optimization, bank-assisted upstream travel for $\beta > 1$, and Pontryagin's maximum principle / Zermelo's navigation equation in transverse and vortical 2D currents
+- Direct collocation dynamic boat model incorporating translational inertia and quadratic hydrodynamic drag against kinematic reference trajectories
+- Empirical evaluation across 12 Pyrimont configurations (sections PY13 and PY17, 6 discharge conditions from $117.9$ to $432.8\;\mathrm{m^3\,s^{-1}}$) using 28 curated precomputed outputs and 14 figure-generation scripts
+
+For setup, execution, and unit tests, please refer to the project [README](fastest_way_to_cross_a_river/README.md).
+
 ---
 
 ## 📄 License
