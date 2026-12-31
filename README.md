@@ -73,6 +73,15 @@ Analytical mechanics visualizations, portrait composites, historical timeline, a
 
 For setup, execution, and unit tests, please refer to the project [README](the_road_to_modern_dynamics/README.md).
 
+### [From Poincaré to Chaos: The Road to Modern Dynamics II](the_road_to_modern_dynamics_2/)
+Qualitative dynamical-systems visualizations, CRTBP equilibrium analysis, Poincaré return maps, double-pendulum simulations, historical portraits, and timeline supporting Part II of *The Road to Modern Dynamics*:
+- Planar equilibrium classification (nodes, saddles, foci) and the Poincaré–Bendixson theorem restricting bounded autonomous planar $\omega$-limit sets
+- Circular restricted three-body problem (CRTBP) equilibria ($L_1$–$L_5$), Jacobi integral conservation, Poincaré return maps, Floquet stability multipliers, and homoclinic tangles
+- Conservative double pendulum Euler–Lagrange equations, energy-dependent Poincaré sections with period-3 resonance islands, elliptic/hyperbolic periodic points, and a 3-panel regularity/chaos/sensitivity animation (`.gif`/`.mp4`/`.png`)
+- Poincaré–Birkhoff twist theorem, archival portraits (Poincaré, Bendixson, Floquet, Birkhoff), and historical timeline (1881–1967)
+
+For setup, execution, and unit tests, please refer to the project [README](the_road_to_modern_dynamics_2/README.md).
+
 ---
 
 ## 📄 License
