@@ -99,6 +99,15 @@ Perturbation-theory schematics, orbital-averaging diagrams, secular normal-mode 
 
 For setup, execution, and unit tests, please refer to the project [README](beyond_kepler_solar_system_stability/README.md).
 
+### [Order and Chaos: The Road to Modern Dynamics III](the_road_to_modern_dynamics_3/)
+Modern dynamical-systems simulations, KAM theory visualizations, Lorenz attractor animations, and long-term Solar System La2010 orbital integrations supporting Part III of *The Road to Modern Dynamics*:
+- Smale horseshoe stretching/folding iterations, symbolic dynamics, period-two orbits, and homoclinic-tangle-to-horseshoe geometry
+- Periodically forced pendulum separatrix breaking into homoclinic chaos alongside invariant-torus winding and KAM Poincaré sections
+- Rayleigh–Bénard thermal convection to the Lorenz equations, strange attractor geometry, and sensitive dependence animations (`.gif`/`.mp4`/`.png`)
+- Secular planetary evolution, Earth–Mars secular resonance, Laskar & Gastineau (2010) 5 Gyr orbital divergence (`La2010a–d` datasets), and historical timeline (1890–2009)
+
+For setup, execution, and unit tests, please refer to the project [README](the_road_to_modern_dynamics_3/README.md).
+
 ---
 
 ## 📄 License
