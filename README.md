@@ -82,6 +82,15 @@ Qualitative dynamical-systems visualizations, CRTBP equilibrium analysis, Poinca
 
 For setup, execution, and unit tests, please refer to the project [README](the_road_to_modern_dynamics_2/README.md).
 
+### [Dynamical Systems: From Equations to Geometry](dynamical_systems_interpreting_motion/)
+Phase-plane geometry, local Jacobian stability classification, dissipation, and Poincaré return-map visualizations built around the nonlinear pendulum:
+- Conceptual state-space transition mapping physical pendulum coordinates $(\theta, \omega)$ to a vector field $(\dot{\theta}, \dot{\omega})$ in phase space
+- Nonlinear pendulum phase portrait illustrating constant-energy contours separating libration, separatrix, and continuous rotation regimes
+- Local stability classification of 2D fixed points (stable node, saddle, linearized center, stable spiral) via Jacobian eigenvalues
+- Conservative vs. weakly damped pendulum phase portraits and discrete Poincaré return-map schematic
+
+For setup, execution, and unit tests, please refer to the project [README](dynamical_systems_interpreting_motion/README.md).
+
 ---
 
 ## 📄 License
