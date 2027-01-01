@@ -111,8 +111,8 @@ Python 3.8+ is required. Dependencies include standard scientific and plotting l
 
 ```bash
 # Clone the repository
-git clone https://github.com/victorastren/medium-public.git
-cd medium-public/beyond_kepler_solar_system_stability
+git clone https://github.com/victorastren/substack-public.git
+cd substack-public/beyond_kepler_solar_system_stability
 
 # Create and activate virtual environment
 python3 -m venv .venv
