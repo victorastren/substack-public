@@ -91,6 +91,14 @@ Phase-plane geometry, local Jacobian stability classification, dissipation, and 
 
 For setup, execution, and unit tests, please refer to the project [README](dynamical_systems_interpreting_motion/README.md).
 
+### [Is the Solar System Really Stable? Lagrange and Laplace’s Discovery](beyond_kepler_solar_system_stability/)
+Perturbation-theory schematics, orbital-averaging diagrams, secular normal-mode visualizations, and Jupiter–Saturn commensurability infographics supporting the historical and mathematical study of Solar System stability:
+- Instantaneous osculating orbits, two-timescale separation, disturbing-function geometry, and pipeline from perturbation potential to orbital-element evolution
+- Secular orbital averaging, Solar System timescale hierarchy, eccentricity vector $(k, h)$ plane geometry, and coupled two-planet secular normal modes
+- Jupiter–Saturn 5:2 Great Inequality near-commensurability and comparison of bounded, resonant, and chaotic long-term orbital evolution regimes
+
+For setup, execution, and unit tests, please refer to the project [README](beyond_kepler_solar_system_stability/README.md).
+
 ---
 
 ## 📄 License
