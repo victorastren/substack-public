@@ -108,6 +108,15 @@ Modern dynamical-systems simulations, KAM theory visualizations, Lorenz attracto
 
 For setup, execution, and unit tests, please refer to the project [README](the_road_to_modern_dynamics_3/README.md).
 
+### [From Quantum Fluctuations to Galaxies and the Cosmic Web](from_primordial_fluctuations_to_cosmic_web/)
+Cosmological perturbation theory, inflation, Planck CMB acoustic oscillations, linear matter power spectra, Zel’dovich anisotropic collapse, and dark-energy growth-suppression visualizations:
+- Static-gas Jeans instability dispersion relation, expanding comoving coordinates, Friedmann spatial curvature, and particle-horizon / Hubble-radius scaling
+- Inflationary stretching of quantum fluctuations, horizon crossing, and scale-invariant ($n_s = 1$) vs. tilted Planck ($n_s \approx 0.965$) primordial power spectra
+- Photon–baryon acoustic oscillations with Planck R3.01 CMB power-spectrum data, CDM vs. baryon perturbation evolution, and matter transfer function $T(k)$ / power spectrum $P(k)$
+- Anisotropic gravitational collapse (sheets, filaments, halos), $\Omega_m(a)$ / $\Omega_\Lambda(a)$ dark-energy suppression of linear structure growth, and five historical cosmology timelines
+
+For setup, execution, and unit tests, please refer to the project [README](from_primordial_fluctuations_to_cosmic_web/README.md).
+
 ---
 
 ## 📄 License
